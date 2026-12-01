@@ -24,6 +24,19 @@ Raw CSV ─► cleaning & missing values ─► EDA / visualization ─► encod
         ─► GridSearchCV tuning ─► evaluation (accuracy / F1 / confusion matrix, R² / MAE / RMSE)
 ```
 
+## Highlights
+
+<p align="center">
+  <img src="assets/student_actual_vs_predicted.png" width="49%" alt="Student performance: actual vs predicted"/>
+  <img src="assets/student_feature_importance.png" width="49%" alt="Student performance feature importance"/>
+</p>
+<p align="center">
+  <img src="assets/ad_click_feature_importance.png" width="40%" alt="Ad click feature importance"/>
+  <img src="assets/ad_click_confusion_matrix.png" width="27%" alt="Ad click confusion matrix"/>
+  <img src="assets/income_kmeans_clusters.png" width="30%" alt="K-Means income clusters"/>
+</p>
+<p align="center"><sub>Student-performance neural network (R² 0.84) · ad-click Random Forest · K-Means income segments. All exported from the saved notebook outputs.</sub></p>
+
 ## Projects
 
 Results are copied **exactly as reported in each notebook's saved output** (test or validation split). Notes flag cases where the metric needs care.
